@@ -1,10 +1,9 @@
 ***
 
-**Controller**
+###**Controller**
 
 1. DoLogin 
-### asd
-#asd
+
 
 
 
@@ -14,7 +13,7 @@
 
 ***
 
-**Service**
+###**Service**
 
 1. CustomerService
 
@@ -22,14 +21,14 @@
 
 ***
 
-**DAO**
+###**DAO**
 
 1. Customer
 
 ***
 
 
-**Model**
+###**Model**
 
 1. Customer
 
@@ -37,7 +36,7 @@
 
 ***
 
-**View**
+###**View**
 
 1. error
 
